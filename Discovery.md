@@ -4,8 +4,9 @@ The landing page. Displays a list of candidates that link to the candidate profi
 ## Navigation
 Link|Description
 ----------|------------
-To About | Link in the header or top nav bar
-To Candidate | Candidate names will be active links
+To [[How to Use]] | Link in the header or top nav bar
+To [[About]] | Link in the header or top nav bar
+To [[Candidate]] | Candidate names will be active links
 
 ## Contents
 A table that contains the candidates and the office they are running/have run for.
