@@ -1,6 +1,6 @@
 [[General Specification]]
 
-# Pages
+## Pages
 
 [[Discovery]]
 
